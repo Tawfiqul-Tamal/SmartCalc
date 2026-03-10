@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tamal Calculator</title>
+<link rel="stylesheet" href="Tamal_Calculator.css">
+</head>
+<body>
+
+<div class="calculator-container">
+
+
+  <div class="theme-toggle">
+    <label class="switch">
+      <input type="checkbox" id="themeSwitch">
+      <span class="slider round"></span>
+    </label>
+    <span>Dark/Light Mode</span>
+  </div>
+
+
+  <div class="calculator">
+    <input type="text" id="display" class="display" disabled>
+    
+  
+    <div class="buttons">
+    
+      <button onclick="clearDisplay()">C</button>
+      <button onclick="deleteLast()">⌫</button>
+      <button onclick="calculate('(')">(</button>
+      <button onclick="calculate(')')">)</button>
+
+ 
+      <button onclick="calculate('sin(')">sin</button>
+      <button onclick="calculate('cos(')">cos</button>
+      <button onclick="calculate('tan(')">tan</button>
+      <button onclick="calculate('log(')">log</button>
+      <button onclick="calculate('ln(')">ln</button>
+      <button onclick="calculate('sqrt(')">√</button>
+      <button onclick="calculate('^')">^</button>
+      <button onclick="calculate('%')">%</button>
+
+
+      <button onclick="appendNumber('7')">7</button>
+      <button onclick="appendNumber('8')">8</button>
+      <button onclick="appendNumber('9')">9</button>
+      <button onclick="calculate('/')">÷</button>
+
+      <button onclick="appendNumber('4')">4</button>
+      <button onclick="appendNumber('5')">5</button>
+      <button onclick="appendNumber('6')">6</button>
+      <button onclick="calculate('*')">×</button>
+
+      <button onclick="appendNumber('1')">1</button>
+      <button onclick="appendNumber('2')">2</button>
+      <button onclick="appendNumber('3')">3</button>
+      <button onclick="calculate('-')">−</button>
+
+      <button onclick="appendNumber('0')">0</button>
+      <button onclick="appendNumber('.')">.</button>
+      <button onclick="calculate('Math.PI')">π</button>
+      <button onclick="calculate('Math.E')">e</button>
+      <button onclick="calculate('+')">+</button>
+      <button onclick="computeResult()" class="equals">=</button>
+
+     
+      <button onclick="memoryClear()">MC</button>
+      <button onclick="memoryRecall()">MR</button>
+      <button onclick="memoryAdd()">M+</button>
+      <button onclick="memorySubtract()">M-</button>
+
+
+      <button onclick="factorial()">x!</button>
+    </div>
+
+  
+    <div class="history">
+      <h3>History</h3>
+      <ul id="historyList"></ul>
+    </div>
+  </div>
+</div>
+
+<script src="Tamal_Calculator.js"></script>
+</body>
+</html>
